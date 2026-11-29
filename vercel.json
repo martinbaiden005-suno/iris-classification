@@ -1,4 +1,9 @@
 {
+  "functions": {
+    "app.py": {
+      "includeFiles": "{backend/**,data/**}"
+    }
+  },
   "rewrites": [
     {
       "source": "/predict",
